@@ -11,7 +11,7 @@ Ultra-Fast & Ultra-Deep Bug Bounty Recon Tool.
 
 ## Installation
 ```bash
-git clone https://github.com/YOURNAME/reconforge
+git clone https://github.com/xdefult-coder/reconforge.git
 cd reconforge
 pip install -r requirements.txt
 
